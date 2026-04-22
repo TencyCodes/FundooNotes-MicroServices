@@ -1,0 +1,19 @@
+﻿using CollaborationService.Application.Features.Collaborations.Commands;
+using FluentValidation;
+
+namespace CollaborationService.Application.Validators;
+
+public class AddCollaboratorValidator : AbstractValidator<AddCollaboratorCommand>
+{
+    public AddCollaboratorValidator()
+    {
+        RuleFor(x => x.NoteId)
+            .NotEmpty();
+
+        RuleFor(x => x.OwnerUserId)
+            .NotEmpty();
+
+        RuleFor(x => x.Dto.CollaboratorUserId)
+            .NotEmpty();
+    }
+}

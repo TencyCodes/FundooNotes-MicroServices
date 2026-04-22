@@ -1,0 +1,20 @@
+﻿using CollaborationService.Domain.Entities;
+using CollaborationService.Infrastructure.Configurations;
+using Microsoft.Extensions.Options;
+using MongoDB.Driver;
+
+namespace CollaborationService.Infrastructure.Persistence;
+
+public class MongoDbContext
+{
+    private readonly IMongoDatabase _database;
+
+    public MongoDbContext(IOptions<MongoDbSettings> settings)
+    {
+        var client = new MongoClient(settings.Value.ConnectionString);
+        _database = client.GetDatabase(settings.Value.DatabaseName);
+    }
+
+    public IMongoCollection<Collaboration> Collaborations =>
+        _database.GetCollection<Collaboration>("Collaborations");
+}

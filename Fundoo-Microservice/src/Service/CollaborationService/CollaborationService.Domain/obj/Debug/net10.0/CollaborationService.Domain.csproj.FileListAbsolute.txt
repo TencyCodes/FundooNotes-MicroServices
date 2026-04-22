@@ -1,0 +1,12 @@
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\bin\Debug\net10.0\CollaborationService.Domain.deps.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\bin\Debug\net10.0\CollaborationService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\bin\Debug\net10.0\CollaborationService.Domain.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.AssemblyInfoInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.AssemblyInfo.cs
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.csproj.CoreCompileInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.sourcelink.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\refint\CollaborationService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\CollaborationService.Domain.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\CollaborationService\CollaborationService.Domain\obj\Debug\net10.0\ref\CollaborationService.Domain.dll

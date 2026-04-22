@@ -1,0 +1,5 @@
+﻿using MediatR;
+
+namespace CollaborationService.Application.Features.Collaborations.Commands;
+
+public record RemoveCollaboratorCommand(Guid NoteId, Guid OwnerUserId, Guid CollaboratorUserId) : IRequest;

@@ -1,0 +1,18 @@
+﻿{
+    "Logging": {
+        "LogLevel": {
+            "Default": "Information",
+            "Microsoft.AspNetCore": "Warning"
+        }
+    },
+    "AllowedHosts": "*",
+    "MongoDbSettings": {
+        "ConnectionString": "mongodb://mongodb:27017",
+        "DatabaseName": "LabelDb"
+    },
+    "JwtSettings": {
+        "Secret": "SUPER_SECRET_KEY_123456789",
+        "Issuer": "FundooNotes",
+        "Audience": "FundooUsers"
+    }
+}

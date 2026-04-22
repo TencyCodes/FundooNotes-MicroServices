@@ -1,0 +1,19 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "JwtSettings": {
+    "Secret": "FundooNotesJwtSecretKey_2026_32Bytes!",
+    "Issuer": "FundooNotes",
+    "Audience": "FundooNotesUsers",
+    "ExpiryInHours": 2
+  },
+  "MongoDbSettings": {
+    "ConnectionString": "mongodb://mongodb:27017",
+    "DatabaseName": "UserServiceDb"
+  },
+  "AllowedHosts": "*"
+}

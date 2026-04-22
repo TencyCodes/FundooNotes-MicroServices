@@ -1,0 +1,43 @@
+﻿using CollaborationService.Application.Interfaces;
+using CollaborationService.Domain.Entities;
+using CollaborationService.Infrastructure.Persistence;
+using MongoDB.Driver;
+
+namespace CollaborationService.Infrastructure.Repositories;
+
+public class CollaborationRepository : ICollaborationRepository
+{
+    private readonly MongoDbContext _context;
+
+    public CollaborationRepository(MongoDbContext context)
+    {
+        _context = context;
+    }
+
+    public async Task<Collaboration?> GetByNoteAndCollaboratorAsync(Guid noteId, Guid ownerUserId, Guid collaboratorUserId)
+    {
+        return await _context.Collaborations
+            .Find(x => x.NoteId == noteId && x.OwnerUserId == ownerUserId && x.CollaboratorUserId == collaboratorUserId)
+            .FirstOrDefaultAsync();
+    }
+
+    public async Task<List<Collaboration>> GetByNoteIdAsync(Guid noteId, Guid ownerUserId)
+    {
+        return await _context.Collaborations
+            .Find(x => x.NoteId == noteId && x.OwnerUserId == ownerUserId)
+            .ToListAsync();
+    }
+
+    public async Task AddAsync(Collaboration collaboration)
+    {
+        await _context.Collaborations.InsertOneAsync(collaboration);
+    }
+
+    public async Task<bool> RemoveAsync(Guid noteId, Guid ownerUserId, Guid collaboratorUserId)
+    {
+        var result = await _context.Collaborations.DeleteOneAsync(
+            x => x.NoteId == noteId && x.OwnerUserId == ownerUserId && x.CollaboratorUserId == collaboratorUserId);
+
+        return result.DeletedCount > 0;
+    }
+}

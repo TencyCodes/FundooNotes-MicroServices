@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\apigateway\\ocelotgateway\\ocelotgateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|solutionrelative:src\\apigateway\\ocelotgateway\\ocelotgateway.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\apigateway\\ocelotgateway\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|solutionrelative:src\\apigateway\\ocelotgateway\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\apigateway\\ocelotgateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|solutionrelative:src\\apigateway\\ocelotgateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\apigateway\\ocelotgateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8706E8E5-2DFE-27B8-69E5-55DFE4B65EE4}|src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj|solutionrelative:src\\apigateway\\ocelotgateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C8264BF-104D-AA58-29AF-767392D987AC}|src\\Service\\NotesService\\NotesService.API\\NotesService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\notesservice\\notesservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0C8264BF-104D-AA58-29AF-767392D987AC}|src\\Service\\NotesService\\NotesService.API\\NotesService.API.csproj|solutionrelative:src\\service\\notesservice\\notesservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B17E30D-C7E4-8859-E685-6F15C9F35852}|src\\Service\\LabelService\\LabelService.API\\LabelService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\labelservice\\labelservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B17E30D-C7E4-8859-E685-6F15C9F35852}|src\\Service\\LabelService\\LabelService.API\\LabelService.API.csproj|solutionrelative:src\\service\\labelservice\\labelservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB6D615-E6A4-2AB8-7AFD-15F71F480ED9}|src\\Service\\CollaborationService\\CollaborationService.API\\CollaborationService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\collaborationservice\\collaborationservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6CB6D615-E6A4-2AB8-7AFD-15F71F480ED9}|src\\Service\\CollaborationService\\CollaborationService.API\\CollaborationService.API.csproj|solutionrelative:src\\service\\collaborationservice\\collaborationservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6235050-6646-1DCB-A99B-4858590D9E48}|src\\Service\\UserService\\UserService.API\\UserService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\userservice\\userservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6235050-6646-1DCB-A99B-4858590D9E48}|src\\Service\\UserService\\UserService.API\\UserService.API.csproj|solutionrelative:src\\service\\userservice\\userservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6235050-6646-1DCB-A99B-4858590D9E48}|src\\Service\\UserService\\UserService.API\\UserService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\userservice\\userservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B6235050-6646-1DCB-A99B-4858590D9E48}|src\\Service\\UserService\\UserService.API\\UserService.API.csproj|solutionrelative:src\\service\\userservice\\userservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C8264BF-104D-AA58-29AF-767392D987AC}|src\\Service\\NotesService\\NotesService.API\\NotesService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\notesservice\\notesservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0C8264BF-104D-AA58-29AF-767392D987AC}|src\\Service\\NotesService\\NotesService.API\\NotesService.API.csproj|solutionrelative:src\\service\\notesservice\\notesservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B17E30D-C7E4-8859-E685-6F15C9F35852}|src\\Service\\LabelService\\LabelService.API\\LabelService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\labelservice\\labelservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{1B17E30D-C7E4-8859-E685-6F15C9F35852}|src\\Service\\LabelService\\LabelService.API\\LabelService.API.csproj|solutionrelative:src\\service\\labelservice\\labelservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CB6D615-E6A4-2AB8-7AFD-15F71F480ED9}|src\\Service\\CollaborationService\\CollaborationService.API\\CollaborationService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\collaborationservice\\collaborationservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6CB6D615-E6A4-2AB8-7AFD-15F71F480ED9}|src\\Service\\CollaborationService\\CollaborationService.API\\CollaborationService.API.csproj|solutionrelative:src\\service\\collaborationservice\\collaborationservice.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6235050-6646-1DCB-A99B-4858590D9E48}|src\\Service\\UserService\\UserService.API\\UserService.API.csproj|c:\\kdrama\\bridgelabz_carl-zeiss\\backend\\fundoo-microservice\\src\\service\\userservice\\userservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B6235050-6646-1DCB-A99B-4858590D9E48}|src\\Service\\UserService\\UserService.API\\UserService.API.csproj|solutionrelative:src\\service\\userservice\\userservice.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.env.example||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.env.example||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": ".env.example",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.env.example",
+              "RelativeDocumentMoniker": ".env.example",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.env.example",
+              "RelativeToolTip": ".env.example",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T11:26:51.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T11:26:44.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\UserService\\UserService.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Service\\UserService\\UserService.API\\appsettings.Development.json",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\UserService\\UserService.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Service\\UserService\\UserService.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T11:25:48.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.dockerignore",
+              "RelativeDocumentMoniker": ".dockerignore",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\.dockerignore",
+              "RelativeToolTip": ".dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T06:37:48.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADgv04AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-04-22T06:37:42.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\ApiGateway\\OcelotGateway\\Dockerfile",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\Dockerfile",
+              "RelativeToolTip": "src\\ApiGateway\\OcelotGateway\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T06:37:28.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\CollaborationService\\CollaborationService.API\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\Service\\CollaborationService\\CollaborationService.API\\Dockerfile",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\CollaborationService\\CollaborationService.API\\Dockerfile",
+              "RelativeToolTip": "src\\Service\\CollaborationService\\CollaborationService.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T06:37:22.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\LabelService\\LabelService.API\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\Service\\LabelService\\LabelService.API\\Dockerfile",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\LabelService\\LabelService.API\\Dockerfile",
+              "RelativeToolTip": "src\\Service\\LabelService\\LabelService.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T06:37:14.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\NotesService\\NotesService.API\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\Service\\NotesService\\NotesService.API\\Dockerfile",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\NotesService\\NotesService.API\\Dockerfile",
+              "RelativeToolTip": "src\\Service\\NotesService\\NotesService.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T06:37:02.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\UserService\\UserService.API\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\Service\\UserService\\UserService.API\\Dockerfile",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\UserService\\UserService.API\\Dockerfile",
+              "RelativeToolTip": "src\\Service\\UserService\\UserService.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-22T06:36:53.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\UserService\\UserService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Service\\UserService\\UserService.API\\appsettings.json",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\UserService\\UserService.API\\appsettings.json",
+              "RelativeToolTip": "src\\Service\\UserService\\UserService.API\\appsettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:36:37.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\CollaborationService\\CollaborationService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Service\\CollaborationService\\CollaborationService.API\\appsettings.json",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\CollaborationService\\CollaborationService.API\\appsettings.json",
+              "RelativeToolTip": "src\\Service\\CollaborationService\\CollaborationService.API\\appsettings.json",
+              "ViewState": "AgIAAA0AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:36:29.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\LabelService\\LabelService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Service\\LabelService\\LabelService.API\\appsettings.json",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\LabelService\\LabelService.API\\appsettings.json",
+              "RelativeToolTip": "src\\Service\\LabelService\\LabelService.API\\appsettings.json",
+              "ViewState": "AgIAAA0AAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:36:21.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\NotesService\\NotesService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Service\\NotesService\\NotesService.API\\appsettings.json",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\Service\\NotesService\\NotesService.API\\appsettings.json",
+              "RelativeToolTip": "src\\Service\\NotesService\\NotesService.API\\appsettings.json",
+              "ViewState": "AgIAABAAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:36:14.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "src\\ApiGateway\\OcelotGateway\\ocelot.json",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\ocelot.json",
+              "RelativeToolTip": "src\\ApiGateway\\OcelotGateway\\ocelot.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-22T06:36:05.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OcelotGateway.csproj",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj",
+              "RelativeDocumentMoniker": "src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj",
+              "RelativeToolTip": "src\\ApiGateway\\OcelotGateway\\OcelotGateway.csproj",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T11:00:44.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ApiGateway\\OcelotGateway\\Program.cs",
+              "ToolTip": "C:\\kdrama\\BridgeLabz_Carl-Zeiss\\Backend\\Fundoo-Microservice\\src\\ApiGateway\\OcelotGateway\\Program.cs",
+              "RelativeToolTip": "src\\ApiGateway\\OcelotGateway\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:00:31.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

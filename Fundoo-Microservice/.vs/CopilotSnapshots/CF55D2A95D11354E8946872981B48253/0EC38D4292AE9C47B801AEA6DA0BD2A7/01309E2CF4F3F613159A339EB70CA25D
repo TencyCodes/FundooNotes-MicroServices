@@ -1,0 +1,67 @@
+﻿using System.Security.Claims;
+using CollaborationService.Application.DTOs;
+using CollaborationService.Application.Features.Collaborations.Commands;
+using CollaborationService.Application.Features.Collaborations.Queries;
+using MediatR;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+
+namespace CollaborationService.API.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+[Authorize]
+public class CollaborationsController : ControllerBase
+{
+    private readonly IMediator _mediator;
+
+    public CollaborationsController(IMediator mediator)
+    {
+        _mediator = mediator;
+    }
+
+    private Guid GetUserId()
+    {
+        var userId = User.FindFirstValue("sub")
+                     ?? User.FindFirstValue(ClaimTypes.NameIdentifier)
+                     ?? User.FindFirstValue("userId");
+
+        if (userId is null)
+            throw new Exception("UserId missing in token");
+
+        return Guid.Parse(userId);
+    }
+
+    [HttpPost("notes/{noteId:guid}/collaborators")]
+    public async Task<IActionResult> AddCollaborator(Guid noteId, AddCollaboratorDto dto)
+    {
+        var ownerUserId = GetUserId();
+
+        var collaborationId = await _mediator.Send(
+            new AddCollaboratorCommand(noteId, ownerUserId, dto));
+
+        return Ok(new { collaborationId });
+    }
+
+    [HttpDelete("notes/{noteId:guid}/collaborators/{collaboratorUserId:guid}")]
+    public async Task<IActionResult> RemoveCollaborator(Guid noteId, Guid collaboratorUserId)
+    {
+        var ownerUserId = GetUserId();
+
+        await _mediator.Send(
+            new RemoveCollaboratorCommand(noteId, ownerUserId, collaboratorUserId));
+
+        return Ok();
+    }
+
+    [HttpGet("notes/{noteId:guid}/collaborators")]
+    public async Task<IActionResult> GetCollaborators(Guid noteId)
+    {
+        var ownerUserId = GetUserId();
+
+        var result = await _mediator.Send(
+            new GetCollaboratorsQuery(noteId, ownerUserId));
+
+        return Ok(result);
+    }
+}

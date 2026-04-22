@@ -1,0 +1,14 @@
+﻿using CollaborationService.Domain.Entities;
+
+namespace CollaborationService.Application.Interfaces;
+
+public interface ICollaborationRepository
+{
+    Task<Collaboration?> GetByNoteAndCollaboratorAsync(Guid noteId, Guid ownerUserId, Guid collaboratorUserId);
+
+    Task<List<Collaboration>> GetByNoteIdAsync(Guid noteId, Guid ownerUserId);
+
+    Task AddAsync(Collaboration collaboration);
+
+    Task<bool> RemoveAsync(Guid noteId, Guid ownerUserId, Guid collaboratorUserId);
+}

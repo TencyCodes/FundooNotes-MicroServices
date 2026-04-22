@@ -1,0 +1,29 @@
+﻿using CollaborationService.Application.Features.Collaborations.Commands;
+using CollaborationService.Application.Interfaces;
+using MediatR;
+
+namespace CollaborationService.Application.Features.Collaborations.Handlers;
+
+public class RemoveCollaboratorCommandHandler : IRequestHandler<RemoveCollaboratorCommand>
+{
+    private readonly ICollaborationRepository _repo;
+
+    public RemoveCollaboratorCommandHandler(ICollaborationRepository repo)
+    {
+        _repo = repo;
+    }
+
+    public async Task Handle(RemoveCollaboratorCommand request, CancellationToken cancellationToken)
+    {
+        if (request.OwnerUserId == request.CollaboratorUserId)
+            throw new Exception("Owner cannot remove himself as collaborator");
+
+        var removed = await _repo.RemoveAsync(
+            request.NoteId,
+            request.OwnerUserId,
+            request.CollaboratorUserId);
+
+        if (!removed)
+            throw new Exception("Collaborator relationship not found");
+    }
+}

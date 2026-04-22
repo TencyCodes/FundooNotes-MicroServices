@@ -1,0 +1,40 @@
+﻿using CollaborationService.Application.Features.Collaborations.Commands;
+using CollaborationService.Application.Interfaces;
+using CollaborationService.Domain.Entities;
+using MediatR;
+
+namespace CollaborationService.Application.Features.Collaborations.Handlers;
+
+public class AddCollaboratorCommandHandler : IRequestHandler<AddCollaboratorCommand, Guid>
+{
+    private readonly ICollaborationRepository _repo;
+
+    public AddCollaboratorCommandHandler(ICollaborationRepository repo)
+    {
+        _repo = repo;
+    }
+
+    public async Task<Guid> Handle(AddCollaboratorCommand request, CancellationToken cancellationToken)
+    {
+        if (request.OwnerUserId == request.Dto.CollaboratorUserId)
+            throw new Exception("Owner cannot collaborate with himself");
+
+        var existing = await _repo.GetByNoteAndCollaboratorAsync(
+            request.NoteId,
+            request.OwnerUserId,
+            request.Dto.CollaboratorUserId);
+
+        if (existing is not null)
+            throw new Exception("Collaborator already exists");
+
+        var collaboration = new Collaboration(
+            request.NoteId,
+            request.OwnerUserId,
+            request.Dto.CollaboratorUserId,
+            request.Dto.Permission);
+
+        await _repo.AddAsync(collaboration);
+
+        return collaboration.Id;
+    }
+}

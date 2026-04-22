@@ -1,0 +1,12 @@
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\bin\Debug\net10.0\LabelService.Domain.deps.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\bin\Debug\net10.0\LabelService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\bin\Debug\net10.0\LabelService.Domain.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.AssemblyInfoInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.AssemblyInfo.cs
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.csproj.CoreCompileInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.sourcelink.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\refint\LabelService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\LabelService.Domain.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\LabelService\LabelService.Domain\obj\Debug\net10.0\ref\LabelService.Domain.dll

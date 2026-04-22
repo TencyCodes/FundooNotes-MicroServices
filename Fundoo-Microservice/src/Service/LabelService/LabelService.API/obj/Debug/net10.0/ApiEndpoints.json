@@ -1,0 +1,76 @@
+[
+  {
+    "ContainingType": "LabelService.API.Controllers.LabelsController",
+    "Method": "Create",
+    "RelativePath": "api/Labels",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "LabelService.Application.DTOs.CreateLabelDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LabelService.API.Controllers.LabelsController",
+    "Method": "Rename",
+    "RelativePath": "api/Labels",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "LabelService.Application.DTOs.RenameLabelDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LabelService.API.Controllers.LabelsController",
+    "Method": "GetLabels",
+    "RelativePath": "api/Labels",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LabelService.API.Controllers.LabelsController",
+    "Method": "AddLabelToNote",
+    "RelativePath": "api/Labels/assign",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "LabelService.Application.DTOs.AddLabelToNoteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LabelService.API.Controllers.LabelsController",
+    "Method": "GetLabelsForNote",
+    "RelativePath": "api/Labels/note/{noteId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "noteId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

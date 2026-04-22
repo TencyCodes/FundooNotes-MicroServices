@@ -1,0 +1,41 @@
+﻿using CollaborationService.Domain.Common;
+using CollaborationService.Domain.Enums;
+
+namespace CollaborationService.Domain.Entities;
+
+public class Collaboration : BaseEntity
+{
+    public Guid NoteId { get; private set; }
+
+    public Guid OwnerUserId { get; private set; }
+
+    public Guid CollaboratorUserId { get; private set; }
+
+    public CollaborationPermission Permission { get; private set; }
+
+    public Collaboration(Guid noteId, Guid ownerUserId, Guid collaboratorUserId, CollaborationPermission permission)
+    {
+        if (noteId == Guid.Empty)
+            throw new ArgumentException("NoteId is required");
+
+        if (ownerUserId == Guid.Empty)
+            throw new ArgumentException("OwnerUserId is required");
+
+        if (collaboratorUserId == Guid.Empty)
+            throw new ArgumentException("CollaboratorUserId is required");
+
+        if (ownerUserId == collaboratorUserId)
+            throw new ArgumentException("Owner cannot be collaborator");
+
+        NoteId = noteId;
+        OwnerUserId = ownerUserId;
+        CollaboratorUserId = collaboratorUserId;
+        Permission = permission;
+    }
+
+    public void SetPermission(CollaborationPermission permission)
+    {
+        Permission = permission;
+        MarkUpdated();
+    }
+}

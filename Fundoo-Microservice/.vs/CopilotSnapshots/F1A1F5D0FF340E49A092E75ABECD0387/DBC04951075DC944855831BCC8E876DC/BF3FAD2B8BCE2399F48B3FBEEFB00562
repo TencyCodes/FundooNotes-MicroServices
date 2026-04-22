@@ -1,0 +1,7 @@
+﻿namespace CollaborationService.Domain.Enums;
+
+public enum CollaborationPermission
+{
+    Viewer = 1,
+    Editor = 2
+}

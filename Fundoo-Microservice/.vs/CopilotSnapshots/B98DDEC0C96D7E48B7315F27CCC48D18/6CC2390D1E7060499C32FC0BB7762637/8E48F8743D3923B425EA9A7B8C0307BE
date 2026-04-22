@@ -1,0 +1,42 @@
+﻿using Microsoft.Extensions.Configuration;
+using Microsoft.Extensions.DependencyInjection;
+using MongoDB.Bson;
+using MongoDB.Bson.Serialization;
+using MongoDB.Bson.Serialization.Serializers;
+using UserService.Application.Interfaces;
+using UserService.Infrastructure.Configurations;
+using UserService.Infrastructure.Persistence;
+using UserService.Infrastructure.Repositories;
+using UserService.Infrastructure.Services;
+
+namespace UserService.Infrastructure;
+
+public static class DependencyInjection
+{
+    public static IServiceCollection AddInfrastructure(this IServiceCollection services, IConfiguration configuration)
+    {
+        ConfigureMongoGuidSerialization();
+
+        // binding mongo setting from appsettings.json
+        services.Configure<MongoDbSettings>(
+            configuration.GetSection("MongoDbSettings"));
+
+        // Register MongoDbContext
+        services.AddSingleton<MongoDbContext>();
+
+        // Register repositories
+        services.AddScoped<IUserRepository, UserRepository>();
+
+        // Register JWT service
+        services.AddScoped<IJwtTokenService, JwtTokenService>();
+
+        return services;
+    }
+
+    private static void ConfigureMongoGuidSerialization()
+    {
+        BsonSerializer.TryRegisterSerializer(new GuidSerializer(GuidRepresentation.Standard));
+        BsonSerializer.TryRegisterSerializer(new NullableSerializer<Guid>(new GuidSerializer(GuidRepresentation.Standard)));
+    }
+}
+

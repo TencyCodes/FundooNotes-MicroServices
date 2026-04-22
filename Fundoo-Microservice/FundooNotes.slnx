@@ -1,0 +1,32 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/ApiGateway/">
+    <Project Path="src/ApiGateway/OcelotGateway/OcelotGateway.csproj" />
+  </Folder>
+  <Folder Name="/src/Service/" />
+  <Folder Name="/src/Service/CollaborationService/">
+    <Project Path="src/Service/CollaborationService/CollaborationService.API/CollaborationService.API.csproj" />
+    <Project Path="src/Service/CollaborationService/CollaborationService.Application/CollaborationService.Application.csproj" />
+    <Project Path="src/Service/CollaborationService/CollaborationService.Domain/CollaborationService.Domain.csproj" />
+    <Project Path="src/Service/CollaborationService/CollaborationService.Infrastructure/CollaborationService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Service/LabelService/">
+    <Project Path="src/Service/LabelService/LabelService.API/LabelService.API.csproj" />
+    <Project Path="src/Service/LabelService/LabelService.Application/LabelService.Application.csproj" />
+    <Project Path="src/Service/LabelService/LabelService.Domain/LabelService.Domain.csproj" />
+    <Project Path="src/Service/LabelService/LabelService.Infrastructure/LabelService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Service/NotesService/">
+    <Project Path="src/Service/NotesService/NotesService.API/NotesService.API.csproj" />
+    <Project Path="src/Service/NotesService/NotesService.Application/NotesService.Application.csproj" />
+    <Project Path="src/Service/NotesService/NotesService.Domain/NotesService.Domain.csproj" />
+    <Project Path="src/Service/NotesService/NotesService.Infrastructure/NotesService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Service/UserService/">
+    <Project Path="src/Service/UserService/UserService.API/UserService.API.csproj" />
+    <Project Path="src/Service/UserService/UserService.Application/UserService.Application.csproj" />
+    <Project Path="src/Service/UserService/UserService.Domain/UserService.Domain.csproj" />
+    <Project Path="src/Service/UserService/UserService.Infrastructure/UserService.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="SharedLibrary.Infrastructure/SharedLibrary.Infrastructure.csproj" />
+</Solution>

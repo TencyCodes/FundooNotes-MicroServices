@@ -1,0 +1,12 @@
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.AssemblyInfoInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.AssemblyInfo.cs
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.csproj.CoreCompileInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.sourcelink.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\bin\Debug\net10.0\SharedLibrary.Infrastructure.deps.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\bin\Debug\net10.0\SharedLibrary.Infrastructure.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\bin\Debug\net10.0\SharedLibrary.Infrastructure.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\refint\SharedLibrary.Infrastructure.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\SharedLibrary.Infrastructure.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\SharedLibrary.Infrastructure\obj\Debug\net10.0\ref\SharedLibrary.Infrastructure.dll

@@ -1,0 +1,5 @@
+﻿using CollaborationService.Domain.Enums;
+
+namespace CollaborationService.Application.DTOs;
+
+public record AddCollaboratorDto(Guid CollaboratorUserId, CollaborationPermission Permission = CollaborationPermission.Viewer);

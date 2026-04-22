@@ -1,0 +1,16 @@
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\bin\Debug\net10.0\NotesService.Application.deps.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\bin\Debug\net10.0\NotesService.Application.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\bin\Debug\net10.0\NotesService.Application.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\bin\Debug\net10.0\NotesService.Domain.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\bin\Debug\net10.0\NotesService.Domain.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.csproj.AssemblyReference.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.AssemblyInfoInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.AssemblyInfo.cs
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.csproj.CoreCompileInputs.cache
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.sourcelink.json
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesSer.CD68D1F9.Up2Date
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\refint\NotesService.Application.dll
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\NotesService.Application.pdb
+C:\kdrama\BridgeLabz_Carl-Zeiss\Backend\Fundoo-Microservice\src\Service\NotesService\NotesService.Application\obj\Debug\net10.0\ref\NotesService.Application.dll

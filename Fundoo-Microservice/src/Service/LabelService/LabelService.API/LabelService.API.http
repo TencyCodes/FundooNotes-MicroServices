@@ -1,0 +1,6 @@
+@LabelService.API_HostAddress = http://localhost:5260
+
+GET {{LabelService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
